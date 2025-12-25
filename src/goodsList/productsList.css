@@ -1,0 +1,13 @@
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    list-style-type: none;
+}
+
+.product-list__item {
+    padding: 8px 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 25%;
+}
